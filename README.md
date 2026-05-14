@@ -2,6 +2,31 @@
 
 NightLife is a mobile app concept for discovering which clubs and bars are active right now. It focuses on live, geo-verified crowd reports, short reviews, queue and entry information, and curated top venue lists for Singapore nightlife.
 
+## iPhone Prototype
+
+This repository includes a no-dependency iPhone-screen prototype:
+
+- `index.html`
+- `styles.css`
+- `app.js`
+
+Open `index.html` in a browser, or run:
+
+```sh
+python3 -m http.server 8000
+```
+
+Then visit <http://localhost:8000>.
+
+The prototype includes:
+
+- Invite-only 18+ login screen.
+- Home screen with Top 5 Clubs and Top 5 Bars.
+- Intent search for genre, queue, crowd, price, and venue type.
+- Venue detail screen with live score, music type, queue, entry, photos, reviews, manager updates, and table booking CTA.
+- Geo-verified live report screen with Dead/Mid/Popping, 1-10 crowd density, camera-only optional snap, queue time, entry price, and music type.
+- Lightweight profile screen without social feed or friend search.
+
 ## Product Positioning
 
 NightLife helps Gen Z users decide where to go tonight without relying on stale venue marketing or long social media searches.
